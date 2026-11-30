@@ -84,12 +84,13 @@
 		<meta property="role" refines="#artist" scheme="marc:relators">art</meta>
 		<dc:contributor id="transcriber-1">Suzanne Shell</dc:contributor>
 		<meta property="file-as" refines="#transcriber-1">Shell, Suzanne</meta>
+		<meta property="schema:alternateName" refines="#transcriber-1">Suzanne L. Shell</meta>
 		<meta property="role" refines="#transcriber-1" scheme="marc:relators">trc</meta>
 		<dc:contributor id="transcriber-2">Virginia Paque</dc:contributor>
 		<meta property="file-as" refines="#transcriber-2">Paque, Virginia</meta>
 		<meta property="role" refines="#transcriber-2" scheme="marc:relators">trc</meta>
-		<dc:contributor id="transcriber-3">Anuradha Valsa</dc:contributor>
-		<meta property="file-as" refines="#transcriber-3">Valsa, Anuradha</meta>
+		<dc:contributor id="transcriber-3">Anuradha Valsa Raj</dc:contributor>
+		<meta property="file-as" refines="#transcriber-3">Rajn, Anuradha Valsa</meta>
 		<meta property="role" refines="#transcriber-3" scheme="marc:relators">trc</meta>
 		<dc:contributor id="transcriber-4">Distributed Proofreaders</dc:contributor>
 		<meta property="file-as" refines="#transcriber-4">Distributed Proofreaders</meta>
